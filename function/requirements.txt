@@ -15,7 +15,7 @@ azure-ai-documentintelligence
 pymupdf>=1.24.0
 
 # Additional runtime / notebook helpers required by the MS Quickstart
-aiohttp==3.9.0b0
+aiohttp==3.13.3
 requests>=2.32.0
 ipykernel>=6.29.0
 tiktoken
